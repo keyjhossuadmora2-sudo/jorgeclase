@@ -1,0 +1,58 @@
+﻿.actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.comment {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+ion-card ion-img,
+ion-card img,
+ion-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.primary-btn {
+  --background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  font-weight: 600;
+}
+
+.input {
+  --background: #fafafa;
+  --color: #111;
+  --placeholder-color: #888;
+  --padding-start: 12px;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+.page-container {
+  width: 92%;
+  max-width: 420px;
+  margin: 12px auto 24px;
+}
+
+.gradient-title {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+
+.post-card {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.caption {
+  margin-top: 8px;
+  font-size: 14px;
+}
+`n`n.meta-block{margin-top:6px}.likes-text{font-weight:600;margin-bottom:4px}.comments-link{color:#3fa3ff;cursor:pointer;font-weight:500}.cta-row{margin-top:10px;display:flex;gap:10px}.cta-btn{--color:#ff447a}
+
